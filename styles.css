@@ -1,0 +1,57 @@
+*{
+   font-family:cursive;
+   text-align:center ; 
+}
+.index_body,.log_body,.slog_body{
+    
+    background:rgb(250, 252, 251);
+    }
+    
+    .aleb,.sleb{
+        border: 3px solid #007bff;
+        margin: 10% 20%;
+        border-radius: 25px;
+        
+    }
+    
+.index_div,.log_form,.slog_form{
+    margin: 10% 35%;
+    border: 3px solid #007bff;
+    padding-bottom:30px ;
+    border-radius: 10px;
+}
+.table_form{
+    margin:10% 35%;
+    border: 3px solid #007bff;
+    padding-bottom:20px;
+    padding-left: 0px;
+    border-radius: 10px;
+    text-align: center;
+}
+.ind-h1,.log_h1,.sub_h1{
+    background: #007bff;
+    color: beige;
+    margin:0% ;
+    padding: 3%;
+    
+}
+button,.btn{
+    background-color: #007bff;
+    color: bisque;
+    border-radius: 50px;
+    border-color:#007bff ;
+    padding: 2%;
+    width: 200px;
+    font-size:large;
+    
+}
+.log_input,.sub_input{
+
+text-align: left;
+font-size: large;
+font-weight: 10px;
+color: #007bff;
+border: none;
+border-bottom:3px solid #007bff;
+width: 300px;
+}
